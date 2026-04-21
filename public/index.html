@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Image/Video Generator</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>AI Image & Video Generator</h1>
+      <p class="subtitle">Upload an image and generate downloadable AI outputs.</p>
+
+      <form id="generateForm" class="card">
+        <label for="imageInput">Upload image</label>
+        <input id="imageInput" name="image" type="file" accept="image/*" required />
+
+        <label for="modeSelect">Generate</label>
+        <select id="modeSelect" name="mode" required>
+          <option value="image">Image</option>
+          <option value="video">Video</option>
+        </select>
+
+        <button type="submit" id="generateBtn">Generate</button>
+      </form>
+
+      <section id="status" class="status"></section>
+
+      <section id="result" class="result hidden">
+        <h2>Generated Output</h2>
+        <div id="preview"></div>
+        <a id="downloadLink" href="#" download class="download-btn">Download</a>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
